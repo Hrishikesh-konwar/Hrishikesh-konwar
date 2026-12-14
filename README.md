@@ -18,5 +18,5 @@ Tech Stack
 Connect
 
 • LinkedIn: linkedin.com/in/hrishikesh-konwar
-• Email: hrishikesh.konwar1995@gmail.com
+• Email: hrishikeshkonwar31295@gmail.com
 • Location: Bangalore, India • Open to Remote
